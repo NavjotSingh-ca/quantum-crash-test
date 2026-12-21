@@ -1,0 +1,1 @@
+{"name":"quantum-crash-test","version":"0.1.0","private":true,"type":"module","license":"MIT","dependencies":{"@noble/post-quantum":"^0.8.0","express":"^5.3.0","cookie-parser":"^1.4.7"}}

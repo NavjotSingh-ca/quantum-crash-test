@@ -1,0 +1,1919 @@
+{
+ "sizes": {
+  "ES256": 324,
+  "ML-DSA-44": 3471,
+  "ML-DSA-65": 4656,
+  "ML-DSA-87": 6414,
+  "Falcon-512": 1120,
+  "ES256+pad3471": 3471,
+  "ES256+pad4656": 4656,
+  "ES256+pad6414": 6414
+ },
+ "chromium": "158.0.8127.107",
+ "results": [
+  {
+   "test": "header, 1 pass",
+   "where": "Node only",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Node only",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Node only",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Apache",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Apache",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Apache",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "HAProxy",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "HAProxy",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "HAProxy",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Node only",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Node only",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Node only",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Apache",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Apache",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Apache",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "HAProxy",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "HAProxy",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "HAProxy",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Node only",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Node only",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Node only",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Apache",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Apache",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "Apache",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "HAProxy",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "HAProxy",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "HAProxy",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Node only",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Node only",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "431"
+  },
+  {
+   "test": "in link",
+   "where": "Node only",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Apache",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Apache",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "Apache",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "HAProxy",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "HAProxy",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "HAProxy",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "431"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Node only",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Node only",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Node only",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Apache",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Apache",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Apache",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "HAProxy",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "HAProxy",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "HAProxy",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx (limits raised)",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx (limits raised)",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx (limits raised)",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Node only",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Node only",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Node only",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Apache",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Apache",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Apache",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "HAProxy",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "HAProxy",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "HAProxy",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Node only",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Node only",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Node only",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Apache",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Apache",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "Apache",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "HAProxy",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "HAProxy",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "HAProxy",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Node only",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Node only",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "431"
+  },
+  {
+   "test": "in link",
+   "where": "Node only",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Apache",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Apache",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "Apache",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "HAProxy",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "HAProxy",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "400"
+  },
+  {
+   "test": "in link",
+   "where": "HAProxy",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header, 1 pass",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "header + 2 in cookie line",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "431"
+  },
+  {
+   "test": "in link",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "test": "browser login",
+   "where": "Node only",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Node only",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Node only",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Apache",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Apache",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Apache",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "HAProxy",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "HAProxy",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "HAProxy",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Node only",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Node only",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Node only",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx",
+   "alg": "ML-DSA-44",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login",
+   "where": "Apache",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Apache",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Apache",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "HAProxy",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "HAProxy",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "HAProxy",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Node only",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Node only",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Node only",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login",
+   "where": "Apache",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Apache",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Apache",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "login 200, cookies kept 4, next page 400"
+  },
+  {
+   "test": "browser login",
+   "where": "HAProxy",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "HAProxy",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "HAProxy",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Node only",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Node only",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Node only",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login",
+   "where": "Apache",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Apache",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Apache",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "login 200, cookies kept 4, next page 400"
+  },
+  {
+   "test": "browser login",
+   "where": "HAProxy",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "HAProxy",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "HAProxy",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx (limits raised)",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Node only",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Node only",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Node only",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Apache",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Apache",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Apache",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "HAProxy",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "HAProxy",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "HAProxy",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx (limits raised)",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx (limits raised)",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx (limits raised)",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Node only",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Node only",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Node only",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx",
+   "alg": "ES256+pad3471",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login",
+   "where": "Apache",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Apache",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Apache",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "HAProxy",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "HAProxy",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "HAProxy",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 1, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Node only",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Node only",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Node only",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login",
+   "where": "Apache",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Apache",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Apache",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "login 200, cookies kept 4, next page 400"
+  },
+  {
+   "test": "browser login",
+   "where": "HAProxy",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "HAProxy",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "HAProxy",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Node only",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Node only",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Node only",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "login 502, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login",
+   "where": "Apache",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Apache",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Apache",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "login 200, cookies kept 4, next page 400"
+  },
+  {
+   "test": "browser login",
+   "where": "HAProxy",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "HAProxy",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "HAProxy",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "browser login",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "login 200, cookies kept 0, next page 401"
+  },
+  {
+   "test": "browser login, split cookie",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "login 200, cookies kept 2, next page 200"
+  },
+  {
+   "test": "browser login, split, 2 passes",
+   "where": "Nginx (limits raised)",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "login 200, cookies kept 4, next page 200"
+  },
+  {
+   "test": "database",
+   "where": "text",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + unique index",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + unique index",
+   "alg": "ML-DSA-44",
+   "ok": false,
+   "detail": "ERROR:  index row size 3488 exceeds btree version 4 maximum 2704 for index \"s_t_key\""
+  },
+  {
+   "test": "database",
+   "where": "text + unique index",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "ERROR:  index row size 4672 exceeds btree version 4 maximum 2704 for index \"s_t_key\""
+  },
+  {
+   "test": "database",
+   "where": "text + unique index",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "ERROR:  index row size 6432 exceeds btree version 4 maximum 2704 for index \"s_t_key\""
+  },
+  {
+   "test": "database",
+   "where": "text + unique index",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + unique index",
+   "alg": "ES256+pad3471",
+   "ok": false,
+   "detail": "ERROR:  index row size 3488 exceeds btree version 4 maximum 2704 for index \"s_t_key\""
+  },
+  {
+   "test": "database",
+   "where": "text + unique index",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "ERROR:  index row size 4672 exceeds btree version 4 maximum 2704 for index \"s_t_key\""
+  },
+  {
+   "test": "database",
+   "where": "text + unique index",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "ERROR:  index row size 6432 exceeds btree version 4 maximum 2704 for index \"s_t_key\""
+  },
+  {
+   "test": "database",
+   "where": "varchar(1000)",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "varchar(1000)",
+   "alg": "ML-DSA-44",
+   "ok": false,
+   "detail": "ERROR:  value too long for type character varying(1000)"
+  },
+  {
+   "test": "database",
+   "where": "varchar(1000)",
+   "alg": "ML-DSA-65",
+   "ok": false,
+   "detail": "ERROR:  value too long for type character varying(1000)"
+  },
+  {
+   "test": "database",
+   "where": "varchar(1000)",
+   "alg": "ML-DSA-87",
+   "ok": false,
+   "detail": "ERROR:  value too long for type character varying(1000)"
+  },
+  {
+   "test": "database",
+   "where": "varchar(1000)",
+   "alg": "Falcon-512",
+   "ok": false,
+   "detail": "ERROR:  value too long for type character varying(1000)"
+  },
+  {
+   "test": "database",
+   "where": "varchar(1000)",
+   "alg": "ES256+pad3471",
+   "ok": false,
+   "detail": "ERROR:  value too long for type character varying(1000)"
+  },
+  {
+   "test": "database",
+   "where": "varchar(1000)",
+   "alg": "ES256+pad4656",
+   "ok": false,
+   "detail": "ERROR:  value too long for type character varying(1000)"
+  },
+  {
+   "test": "database",
+   "where": "varchar(1000)",
+   "alg": "ES256+pad6414",
+   "ok": false,
+   "detail": "ERROR:  value too long for type character varying(1000)"
+  },
+  {
+   "test": "database",
+   "where": "text + index on hash",
+   "alg": "ES256",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + index on hash",
+   "alg": "ML-DSA-44",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + index on hash",
+   "alg": "ML-DSA-65",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + index on hash",
+   "alg": "ML-DSA-87",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + index on hash",
+   "alg": "Falcon-512",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + index on hash",
+   "alg": "ES256+pad3471",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + index on hash",
+   "alg": "ES256+pad4656",
+   "ok": true,
+   "detail": "saved"
+  },
+  {
+   "test": "database",
+   "where": "text + index on hash",
+   "alg": "ES256+pad6414",
+   "ok": true,
+   "detail": "saved"
+  }
+ ]
+}
