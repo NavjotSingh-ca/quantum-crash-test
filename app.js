@@ -1,20 +1,53 @@
-// A tiny app with a login. Default Express/Node settings.
+// A tiny app with a login, using default Express and Node settings.
 import express from 'express';
 import cookieParser from 'cookie-parser';
 import { sign, verify, ALGS } from './tokens.js';
-const app = express(); app.use(cookieParser());
-const opt = { httpOnly: true, sameSite: 'lax', path: '/' };
-const CH = 3500;
-const setChunked = (res, name, t) => { for (let i = 0; i * CH < t.length; i++) res.cookie(`${name}.${i}`, t.slice(i * CH, (i + 1) * CH), opt); };
-const getChunked = (req, name) => { let s = ''; for (let i = 0; req.cookies[`${name}.${i}`]; i++) s += req.cookies[`${name}.${i}`]; return s; };
-app.get('/token', (q, r) => r.json({ token: sign(q.query.alg) }));
-app.get('/algs', (q, r) => r.json(ALGS));
-app.get('/login', (q, r) => { r.cookie('session', sign(q.query.alg), opt); r.send('login accepted'); });
-app.get('/login-chunked', (q, r) => { setChunked(r, 'session', sign(q.query.alg)); r.send('login accepted'); });
-app.get('/login-chunked-two', (q, r) => { setChunked(r, 'session', sign(q.query.alg)); setChunked(r, 'idt', sign(q.query.alg, { typ: 'id' })); r.send('login accepted'); });
-app.get('/me', (q, r) => {
-  const bearer = (q.headers.authorization || '').replace(/^Bearer /, '');
-  const u = verify(bearer || q.query.t || q.cookies.session || getChunked(q, 'session'));
-  u ? r.send('LOGGED IN as ' + u.name) : r.status(401).send('NOT LOGGED IN');
+
+const COOKIE = { httpOnly: true, sameSite: 'lax', path: '/' };
+const CHUNK = 3500; // small enough for one cookie (browsers stop at about 4,096)
+
+const app = express();
+app.use(cookieParser());
+
+// Splits a token across name.0, name.1, ... (a common way around the cookie limit).
+function setSplitCookie(res, name, token) {
+  for (let i = 0; i * CHUNK < token.length; i++) {
+    res.cookie(`${name}.${i}`, token.slice(i * CHUNK, (i + 1) * CHUNK), COOKIE);
+  }
+}
+
+function getSplitCookie(req, name) {
+  let token = '';
+  for (let i = 0; req.cookies[`${name}.${i}`]; i++) token += req.cookies[`${name}.${i}`];
+  return token;
+}
+
+// Used by the test runner to get the tokens it sends.
+app.get('/algs', (req, res) => res.json(ALGS));
+app.get('/token', (req, res) => res.json({ token: sign(req.query.alg) }));
+
+// Three ways to log in.
+app.get('/login', (req, res) => {
+  res.cookie('session', sign(req.query.alg), COOKIE);
+  res.send('login accepted');
 });
-app.listen(+process.env.PORT, '127.0.0.1', () => console.log('up'));
+app.get('/login-chunked', (req, res) => {
+  setSplitCookie(res, 'session', sign(req.query.alg));
+  res.send('login accepted');
+});
+app.get('/login-chunked-two', (req, res) => {
+  setSplitCookie(res, 'session', sign(req.query.alg));
+  setSplitCookie(res, 'idt', sign(req.query.alg, { typ: 'id' }));
+  res.send('login accepted');
+});
+
+// The page you only see when logged in. The signature really is checked.
+app.get('/me', (req, res) => {
+  const bearer = (req.headers.authorization || '').replace(/^Bearer /, '');
+  const token = bearer || req.query.t || req.cookies.session || getSplitCookie(req, 'session');
+  const user = verify(token);
+  if (user) res.send('LOGGED IN as ' + user.name);
+  else res.status(401).send('NOT LOGGED IN');
+});
+
+app.listen(+process.env.PORT, '127.0.0.1');
