@@ -7,6 +7,13 @@ const COOKIE = { httpOnly: true, sameSite: 'lax', path: '/' };
 const CHUNK = 3500; // small enough for one cookie (browsers stop at about 4,096)
 
 const app = express();
+
+// Only the kinds of signature in this test; anything else gets a plain answer instead of a crash.
+app.use((req, res, next) => {
+  const needsAlg = req.path === '/token' || req.path.startsWith('/login');
+  if (needsAlg && !ALGS.includes(req.query.alg)) return res.status(400).send('Unknown alg. See /algs.');
+  next();
+});
 app.use(cookieParser());
 
 // Splits a token across name.0, name.1, ... (a common way around the cookie limit).
@@ -50,4 +57,4 @@ app.get('/me', (req, res) => {
   else res.status(401).send('NOT LOGGED IN');
 });
 
-app.listen(+process.env.PORT, '127.0.0.1');
+app.listen(Number(process.env.PORT ?? 9000), '127.0.0.1');
