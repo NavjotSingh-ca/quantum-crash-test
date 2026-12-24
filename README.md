@@ -57,6 +57,8 @@ pip install playwright && playwright install --with-deps chromium
 python3 run.py
 ```
 
+`python3 run.py --check` compares your run with `results.json` instead of replacing it. GitHub does the same on a fresh machine after every change: [see the runs](https://github.com/NavjotSingh-ca/quantum-crash-test/actions).
+
 | File | What it does |
 |---|---|
 | `tokens.js` | Makes and checks the signed tokens |

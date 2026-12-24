@@ -1,0 +1,16 @@
+name: Repeat the experiment
+# Runs everything on a fresh machine and compares each check with results.json. By button, or when the code changes.
+on: [push, pull_request, workflow_dispatch]
+permissions: { contents: read }
+jobs:
+  repeat:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: sudo apt-get update && sudo apt-get install -y nginx apache2 haproxy postgresql
+      - run: npm ci
+      - run: sudo pip install --break-system-packages playwright==1.63.0 && sudo playwright install --with-deps chromium
+      - run: sudo env "PATH=$PATH" python3 run.py --check

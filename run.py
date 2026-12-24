@@ -234,6 +234,19 @@ def print_results():
                 print(f"  {'ok  ' if r['ok'] else 'FAIL'} {r['alg']:<14} {r['detail']}")
 
 
+def compare_with_published():
+    """Say where this run differs from results.json, and leave the file as it is."""
+    with open("results.json") as f:
+        published = {(r["test"], r["where"], r["alg"]): r["ok"] for r in json.load(f)["results"]}
+    now = {(r["test"], r["where"], r["alg"]): r["ok"] for r in results}
+    different = [key for key in published | now if published.get(key) != now.get(key)]
+    for key in different:
+        print("DIFFERENT", *key, "published:", published.get(key), "now:", now.get(key))
+    print(f"{len(now) - len(different)} of {len(published)} checks gave the published result.")
+    if different:
+        sys.exit(1)
+
+
 def main():
     try:
         start_servers()
@@ -249,6 +262,9 @@ def main():
             process.terminate()
 
     sizes = {alg: len(token) for alg, token in tokens.items()}
+    if "--check" in sys.argv:
+        compare_with_published()
+        return
     with open("results.json", "w") as f:
         json.dump({"sizes": sizes, "chromium": chromium, "results": results}, f, indent=1)
         f.write("\n")
